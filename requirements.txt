@@ -1,0 +1,16 @@
+google-adk
+streamlit
+streamlit-extras
+python-dotenv
+pandas
+plotly
+reportlab
+fpdf
+speechrecognition
+pyttsx3
+pyaudio
+streamlit-webrtc
+sqlalchemy
+pillow
+streamlit-option-menu
+streamlit-lottie
