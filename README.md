@@ -2,6 +2,8 @@
 
 An AI-powered emotional wellness companion built with Google's Agent Development Kit (ADK), Gemini AI, and Streamlit. This application provides empathetic support through specialized AI agents that work together to understand and respond to your emotional needs.
 
+
+(Checkout the execution screenshots in Issues section)
 ---
 
 ## ✨ Features
